@@ -1,0 +1,10 @@
+{
+  "name": "agency-os-plugin",
+  "description": "6 agency skills: client onboarding, reporter, strategy, biweekly update, agency new biz, report template. Built for the Agency Operating System workshop.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jason Condie",
+    "email": "jdcondie@gmail.com"
+  },
+  "homepage": "https://github.com/jdcondie/agency-os-plugin"
+}
