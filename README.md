@@ -25,6 +25,12 @@ https://github.com/jdcondie/agency-os-plugin
 3. Sync → Install
 4. Open a Cowork chat. Type `/` to see the slash commands.
 
+## Going further
+
+These 6 skills are the free tier. The paid **Client Delivery Templates Pack** ($97) adds the full engagement kit: onboarding, reporting cadence, strategy docs, and the templates that turn each of these into a repeatable client deliverable.
+
+More at [jaycondie.com](https://jaycondie.com).
+
 ## License
 
 MIT.
